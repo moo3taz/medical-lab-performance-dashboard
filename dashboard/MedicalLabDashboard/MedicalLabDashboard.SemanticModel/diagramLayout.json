@@ -1,0 +1,26 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "name": "All tables",
+      "zoomValue": 100,
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "Medical Lab",
+          "nodeLineageTag": "6d3b37c0-6f25-49d7-b025-67bddc09ff20",
+          "size": {
+            "height": 300,
+            "width": 234
+          }
+        }
+      ],
+      "ordinal": 0
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

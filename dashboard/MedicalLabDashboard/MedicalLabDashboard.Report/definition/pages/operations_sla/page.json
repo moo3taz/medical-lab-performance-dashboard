@@ -1,0 +1,68 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "operations_sla",
+  "displayName": "Operations & SLA",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "operations_sla_branch",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medical Lab"
+              }
+            },
+            "Property": "Branch"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "operations_sla_visit_type",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medical Lab"
+              }
+            },
+            "Property": "Visit_Type"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "operations_sla_test_category",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medical Lab"
+              }
+            },
+            "Property": "Test_Category"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "operations_sla_sla_status",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medical Lab"
+              }
+            },
+            "Property": "SLA_Status"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

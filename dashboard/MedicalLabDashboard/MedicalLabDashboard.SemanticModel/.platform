@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "MedicalLabDashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c7863937-aeae-4ce2-ac12-ce81a9178a01"
+  }
+}
